@@ -5,6 +5,19 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.9] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v0.2.8, each with green checks:
+
+- ci(dependabot): monatlich und gruppiert (#35)
+- chore(ci): Bump the actions group across 1 directory with 5 updates (#21)
+- chore(deps): Python-Abhaengigkeiten mit Hashes aktualisieren (#36)
+- chore(deps): Python-Abhaengigkeiten komplett aktualisieren (#38)
+
+---
+
 ## [0.2.8] - 2026-12-05
 
 ### Changed
